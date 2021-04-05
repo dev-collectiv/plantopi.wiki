@@ -1,0 +1,8 @@
+### Environmental variables, .env
+./client/.env
+```shell
+REACT_APP_SOCKET_HOST=http://localhost
+REACT_APP_SOCKET_PORT=3002
+REACT_APP_API_HOST=http://localhost
+REACT_APP_API_PORT=3001
+```
